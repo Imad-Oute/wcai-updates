@@ -1,14 +1,14 @@
 {
   "name": "Upsellix",
   "slug": "woocommerce-ai-chat",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "download_url": "https://updates.upsellix.com/woocommerce-ai-chat.zip",
   "homepage": "https://updates.upsellix.com/",
   "requires": "6.3",
   "tested": "6.5",
   "requires_php": "8.0",
-  "last_updated": "2026-11-27 23:38:12",
+  "last_updated": "2026-11-28 20:16:49",
   "sections": {
-    "changelog": "<ul><li>New: the rich shopping assistant is on for every store. Shoppers now get product cards with price and stock, a side-by-side comparison table, quick-reply buttons, and an optional \"Use my cart for this message\" switch, instead of plain text only.</li> <li>Improved: \"Compare it with the Halden Aura Buds\" on a product page now compares that product with the one named, instead of asking \"Which product do you mean?\" after a product list.</li> <li>Improved: comparison and \"similar products\" questions can quote the prices of the other products they compare, instead of falling back to \"I couldn't confirm the figures\".</li> <li>Improved: the \"Use my cart for this message\" switch no longer disappears after a plain text answer.</li> <li>Privacy: the assistant remembers shopping preferences for up to 30 minutes (no raw transcript is saved), and Conversation memory is on by default. Stores directed at children always stay off. Turn it off under Settings → Conversation memory; chat history in Analytics and Unanswered questions is not recorded while it is on.</li> <li>Note: existing stores keep the choice they already saved. Add-to-cart from the chat stays off.</li> </ul>"
+    "changelog": "<ul><li>Improved: when Upsellix cannot start preparing your catalogue, the AI connection page now says plainly that the problem is on our side, not your store or your key, instead of asking you to keep pressing the button.</li> </ul>"
   }
 }
